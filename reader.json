@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "kormo-jibonmukhi-7",
+  "repo": "softwarebind/boi-reader-kormo-jibonmukhi-7",
+  "title": "কর্ম ও জীবনমুখী শিক্ষা",
+  "subtitle": "সপ্তম শ্রেণি",
+  "classLevels": [
+    7
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 52,
+  "totalPages": 52,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T18:28:36.738Z"
+}
